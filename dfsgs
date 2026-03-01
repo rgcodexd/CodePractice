@@ -1,0 +1,17 @@
+try:
+    with open( 'C:\Users\Rahul\OneDrive\Desktop\company.txt', 'r') as file:
+        content = file.read(50)
+        if len(content) < 50:
+            raise ValueError('Less than 50 characters in the file')
+
+        T1 = tuple(content)
+
+        print(f"First 50 characters from 'C:\Users\Rahul\OneDrive\Desktop\company.txt' have been stored in the tuple T1:")
+        print(T1)
+
+except FileNotFoundError:
+    print("Error: 'C:\Users\Rahul\OneDrive\Desktop\company.txt' not found.")
+except ValueError as ve:
+    print(f"Error: {ve}")
+except Exception as e:
+    print(f"An unexpected error occurred: {e}")

@@ -1,0 +1,36 @@
+def count_chars_words_lines(file_path):
+    try:
+        with open(file_path, 'r') as file:
+            content = file.read()
+
+            # Counting characters
+            num_chars = len(content)
+
+            # Counting words
+            words = content.split()
+            num_words = len(words)
+
+            # Counting lines
+            lines = content.split('\n')
+            num_lines = len(lines)
+
+            return num_chars, num_words, num_lines
+
+    except FileNotFoundError:
+        return "File not found."
+
+# Provide the path to your file
+file_path ="C:/Users/Rahul/OneDrive/Desktop/text.txt"
+
+
+# Call the function
+result = count_chars_words_lines(file_path)
+
+# Display the result
+if isinstance(result, tuple):
+    num_chars, num_words, num_lines = result
+    print(f"Total Characters: {num_chars}")
+    print(f"Total Words: {num_words}")
+    print(f"Total Lines: {num_lines}")
+else:
+    print(result)

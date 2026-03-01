@@ -1,0 +1,11 @@
+def check_name(name):
+    for char in name:
+        if char.isdigit() or not char.isalpha():
+            raise ValueError("invalid name enterned !!!")
+    else:
+        print(f"Hello {name}")
+try:
+    input_name=input("Enter Your name : ")
+    check_name(input_name)
+except ValueError as e:
+    print("error :",e)    

@@ -1,0 +1,18 @@
+def find_string(text, word):
+    positions=[]
+    start_point=0
+    while True:
+        #find position of word in text
+        pos=text.find(word, start_point)
+        #if no match found,exit loop
+        if pos== -1:
+            break
+        positions.append(pos)
+        start_point=pos +1
+    if positions:
+        return positions
+    else:
+        return -1
+my_text= "Hello world,hello again!!"
+my_word= "hello"
+print(find_string(my_text,my_word))

@@ -1,0 +1,38 @@
+def print_pattern(n):
+    for i in range(n):
+        spaces = " " * (n - i - 1)
+        pattern = ""
+
+        # Build the first part of the pattern
+        for j in range(i + 1):
+            pattern += chr(ord('A') + j)
+
+        # Build the second part of the pattern
+        for j in range(i - 1, -1, -1):
+            pattern += chr(ord('A') + j)
+
+        print(spaces + pattern)
+
+    for i in range(n - 2, -1, -1):
+        spaces = " " * (n - i - 1)
+        pattern = ""
+
+        # Build the first part of the pattern
+        for j in range(i + 1):
+            pattern += chr(ord('A') + j)
+
+        # Build the second part of the pattern
+        for j in range(i - 1, -1, -1):
+            pattern += chr(ord('A') + j)
+
+        print(spaces + pattern)
+
+# Set the value of n
+n = 2
+
+# Call the function to print the pattern
+print_pattern(n)
+#include<iostream.h>
+int main (){
+    
+}

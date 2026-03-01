@@ -1,0 +1,25 @@
+import math
+
+# Take the values of a, b and c from the user
+a = float(input("Enter the value of a: "))
+b = float(input("Enter the value of b: "))
+c = float(input("Enter the value of c: "))
+
+# Calculate the discriminant
+d = b**2 - 4*a*c
+
+# Check the value of the discriminant and print the roots
+if d > 0:
+    # Two distinct real roots
+    x1 = (-b + math.sqrt(d)) / (2*a)
+    x2 = (-b - math.sqrt(d)) / (2*a)
+    print("The roots are", x1, "and", x2)
+elif d == 0:
+    # One repeated real root
+    x = -b / (2*a)
+    print("The root is", x)
+else:
+    # Two complex roots
+    x_real = -b / (2*a)
+    x_imag = math.sqrt(-d) / (2*a)
+    print("The roots are", x_real, "+", x_imag, "i and", x_real, "-", x_imag, "i")

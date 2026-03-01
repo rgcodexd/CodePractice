@@ -1,0 +1,36 @@
+class StringOperations:
+    def _init_(self, input_string):
+        self.input_string = input_string
+
+    def find_frequency(self, char):
+        frequency = self.input_string.count(char)
+        print(f"Frequency of '{char}' in the string: {frequency}")
+
+    def replace_character(self, old_char, new_char):
+        modified_string = self.input_string.replace(old_char, new_char)
+        print(f"String after replacing '{old_char}' with '{new_char}': {modified_string}")
+
+    def remove_first_occurrence(self, char):
+        modified_string = self.input_string.replace(char, '', 1)
+        print(f"String after removing the first occurrence of '{char}': {modified_string}")
+
+    def remove_all_occurrences(self, char):
+        modified_string = self.input_string.replace(char, '')
+        print(f"String after removing all occurrences of '{char}': {modified_string}")
+
+# User input
+input_str = input("Enter a string: ")
+operations = StringOperations(input_str)
+
+char_to_find = input("Enter a character to find its frequency: ")
+operations.find_frequency(char_to_find)
+
+old_char = input("Enter a character to replace: ")
+new_char = input(f"Enter the replacement character for '{old_char}': ")
+operations.replace_character(old_char, new_char)
+
+char_to_remove_first = input("Enter a character to remove the first occurrence: ")
+operations.remove_first_occurrence(char_to_remove_first)
+
+char_to_remove_all = input("Enter a character to remove all occurrences: ")
+operations.remove_all_occurrences(char_to_remove_all)

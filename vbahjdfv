@@ -1,0 +1,8 @@
+def print_cube_dict():
+    number={}
+    for i in range(1,6):
+        cube=i**3
+        number[i]=cube
+    for j in number:
+        print(j,":",number[j])
+print_cube_dict()
